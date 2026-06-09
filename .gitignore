@@ -13,3 +13,7 @@ yarn-error.log*
 /.changelog
 .npm/
 yarn.lock
+
+# MultiColor Print Studio app
+app/node_modules/
+app/dist/
